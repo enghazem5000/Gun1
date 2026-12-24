@@ -1,0 +1,16 @@
+{
+  "name": "قناص السماء - Sky Hunter",
+  "short_name": "قناص السماء",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#1e293b",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
